@@ -1,0 +1,6 @@
+version: v2beta1
+
+imports:
+  - path: ./subA/devspace.yaml
+  - path: ./subB/devspace.yaml
+  - path: ./subC/devspace.yaml

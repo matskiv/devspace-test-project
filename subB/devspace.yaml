@@ -1,0 +1,5 @@
+version: v2beta1
+
+pipelines:
+  pipeline-b:
+    run: echo "pipeline-b"
